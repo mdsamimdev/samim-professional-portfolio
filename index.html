@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MD Samim Ansari — Software Engineer portfolio, Java, Spring Boot, web development and personal projects.">
+  <title>MD Samim Ansari | Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home" aria-label="Samim Ansari home"><span class="logo-mark">SA</span><span>Samim Ansari<span class="accent">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation">☰</button>
+      <nav class="nav" id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Engineer · B.Tech CSE</p>
+          <h1>Hi, I'm<br>MD Samim <span>Ansari.</span></h1>
+          <p class="hero-role">Java Backend &amp; Web Development</p>
+          <p class="intro">Computer Science graduate with a strong foundation in Core Java, Spring Boot, and MySQL. I enjoy building reliable applications, solving problems, and developing responsive web experiences.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore my projects</a>
+            <a class="button secondary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=samim24325@gmail.com" target="_blank" rel="noopener noreferrer">Email me</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/mdsamimdev" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/md-samim-ansari-2301042b3" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="location">Bengaluru, India</span>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Professional profile">
+          <div class="profile-monogram" aria-hidden="true">SA<span>.</span></div>
+          <h2>MD Samim Ansari</h2>
+          <p>Software Engineer</p>
+          <div class="profile-divider"></div>
+          <dl>
+            <div><dt>Degree</dt><dd>B.Tech CSE</dd></div>
+            <div><dt>University</dt><dd>JIS University</dd></div>
+            <div><dt>CGPA</dt><dd>8.08 / 10</dd></div>
+          </dl>
+          <div class="availability"><span></span>Open to entry-level opportunities</div>
+        </aside>
+      </div>
+    </section>
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">About me</p><h2>Building software with purpose.</h2></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I'm a Computer Science and Engineering graduate from JIS University, Kolkata. My project experience includes backend development, REST APIs, database replication, exception handling and unit testing.</p>
+          <p>I am interested in entry-level Java Developer and Software Engineer opportunities where I can contribute to practical applications and continue developing my technical skills.</p>
+        </div>
+        <div class="about-focus"><h3>Technical focus</h3><ul><li>Java and object-oriented development</li><li>Spring Boot and RESTful APIs</li><li>Relational database management</li><li>Responsive web development</li></ul></div>
+      </div>
+    </section>
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Technical skills</p><h2>My technical toolkit.</h2></div>
+        <div class="skill-grid">
+          <article class="skill"><h3><span class="skill-mark">&lt;/&gt;</span> Programming Languages</h3><div class="chips"><span>Java</span><span>Java 8</span><span>C</span><span>C++</span></div></article>
+          <article class="skill"><h3><span class="skill-mark">UI</span> Web Technologies</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span></div></article>
+          <article class="skill skill-wide"><h3><span class="skill-mark">API</span> Backend Technologies</h3><div class="chips"><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span><span>Microservices</span><span>RESTful APIs</span><span>Spring Security (JWT)</span></div></article>
+          <article class="skill"><h3><span class="skill-mark">DB</span> Database &amp; Testing</h3><div class="chips"><span>MySQL</span><span>Multi-Database Configuration</span><span>JUnit</span><span>Mockito</span></div></article>
+          <article class="skill"><h3><span class="skill-mark">⚙</span> Tools &amp; Utilities</h3><div class="chips"><span>Postman</span><span>Swagger</span><span>SOAP</span><span>GitHub</span><span>IntelliJ IDEA</span><span>Eclipse</span></div></article>
+          <article class="skill"><h3><span class="skill-mark">{ }</span> Core Concepts</h3><div class="chips"><span>Object-Oriented Programming</span><span>Data Structures</span><span>Exception Handling</span><span>Layered Architecture</span></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">Selected projects</p><h2>From ideas to applications.</h2></div>
+      <div class="projects">
+        <article class="project-card">
+          <div class="project-visual replication" aria-label="Employee records replicated from master to replica database">
+            <div class="diagram-node">Master DB</div><div class="diagram-flow"><span>INSERT / UPDATE</span><span class="diagram-line"></span><strong>Spring Boot Scheduler</strong><span class="diagram-line"></span></div><div class="diagram-node">Replica DB</div>
+          </div>
+          <div class="project-info"><p class="project-type">Backend development</p><h3>Employee Data Replication System</h3><p>Spring Boot application that replicates employee records between databases, handles errors, and sends SMTP notifications. Includes scheduled tasks and unit tests; JWT-based security is being implemented.</p>
+            <div class="chips"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JPA</span><span>Hibernate</span><span>REST API</span><span>JUnit</span><span>Mockito</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual portal" aria-label="University resource portal interface concept"><div class="mock-window"><div class="window-bar"><i></i><i></i><i></i></div><strong>Department Portal</strong><div class="portal-items"><div>Resources</div><div>Files &amp; Folders</div></div><div class="portal-chat">Gemini AI · FAQ assistant</div></div></div>
+          <div class="project-info"><p class="project-type">Full-stack web application</p><h3>Know Your Department</h3><p>University resource portal with file and folder management, reusable React components, loading states, optimized API requests, and a Gemini AI-powered FAQ feature.</p><div class="chips"><span>Next.js</span><span>Express.js</span><span>MongoDB</span><span>Gemini AI</span><span>REST APIs</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual storefront" aria-label="MobileHub storefront layout"><div class="mock-window"><div class="window-bar"><i></i><i></i><i></i></div><strong>mobilehub<span class="accent">.</span></strong><div class="phone-row"><i></i><i></i><i></i></div><div class="shop-label">Smartphone collection</div></div></div>
+          <div class="project-info"><p class="project-type">Frontend development</p><h3>MobileHub</h3><p>Responsive smartphone catalogue with product listings, rupee pricing, CSS-only category filters and product previews.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span></div><div class="project-links"><a href="https://mdsamimdev.github.io/mobileHub/" target="_blank" rel="noopener noreferrer">Live website</a><a href="https://github.com/mdsamimdev/mobileHub" target="_blank" rel="noopener noreferrer">Source code</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual personal" aria-label="Portfolio interface concept"><div class="mock-window"><div class="window-bar"><i></i><i></i><i></i></div><strong>Samim Ansari<span class="accent">.</span></strong><div class="mock-heading">Software Engineer</div><div class="mock-tiles"><i></i><i></i><i></i></div></div></div>
+          <div class="project-info"><p class="project-type">Frontend development</p><h3>Personal Portfolio Website</h3><p>Personal website showcasing my technical skills, education and projects, with responsive navigation and direct contact links.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://github.com/mdsamimdev/samim-portfolio" target="_blank" rel="noopener noreferrer">Source code</a></div></div>
+        </article>
+      </div>
+    </section>
+    <section class="section section-alt" id="education">
+      <div class="container"><div class="section-heading"><p class="eyebrow">Education &amp; certification</p><h2>My background.</h2></div>
+        <div class="education-grid">
+          <article class="education-card"><p class="date">September 2022 – July 2026</p><h3>JIS University, Kolkata</h3><p>B.Tech in Computer Science and Engineering</p><strong>CGPA: 8.08 / 10</strong></article>
+          <article class="education-card"><p class="date">May 2020 – May 2022</p><h3>S.T.D College Ghurapali</h3><p>Higher Secondary Science (12th)</p></article>
+          <article class="education-card"><p class="date">2025</p><h3>Java Programming</h3><p>NPTEL Certification</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="contact">
+      <div class="contact-card"><p class="eyebrow">Get in touch</p><h2>Let's build something together.</h2><p>I'm open to entry-level Software Engineer and Java Developer opportunities.</p>
+        <a class="email-address" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=samim24325@gmail.com" target="_blank" rel="noopener noreferrer">samim24325@gmail.com</a>
+        <div class="actions"><a class="button primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=samim24325@gmail.com" target="_blank" rel="noopener noreferrer">Open Gmail</a><a class="button secondary" href="https://www.linkedin.com/in/md-samim-ansari-2301042b3" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="button secondary" href="https://github.com/mdsamimdev" target="_blank" rel="noopener noreferrer">GitHub profile</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="container"><span>© 2026 MD Samim Ansari</span><a href="#home">Back to top</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
